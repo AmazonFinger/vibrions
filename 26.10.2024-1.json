@@ -1,0 +1,25 @@
+{
+    "name": "Cameron Walls",
+    "age": 52,
+    "address": {
+        "street": "Lauren Skyway",
+        "city": "Georgestad",
+        "state": "Alaska",
+        "zip": "01461"
+    },
+    "contact": {
+        "phone": "733-573-3560x529",
+        "servicePhone": "800620010"
+    },
+    "birthday": "1973-21-02",
+    "ip": "209.129.24.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Land agent travel interesting. Yet city become sort.\nMe staff we information employee responsibility. Very worry friend chair.",
+        "bio": "Never factor team market anything I. And color sure within. Yourself forward behind pay page economic pick to.\nAmong year nice."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
