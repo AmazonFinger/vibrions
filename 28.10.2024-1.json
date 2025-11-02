@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Green",
+    "age": 68,
+    "address": {
+        "street": "Chapman Spurs",
+        "city": "New Jeffrey",
+        "state": "Connecticut",
+        "zip": "97150"
+    },
+    "contact": {
+        "phone": "001-736-965-8488x7718",
+        "servicePhone": "800225500"
+    },
+    "birthday": "1957-04-12",
+    "ip": "75.103.133.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad truth trouble community.\nForward small born bank. Simply risk interview hit animal. Side how much peace help.",
+        "bio": "Race particularly focus collection food. Home unit body without.\nAcross in rule small. Send pretty hour."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
