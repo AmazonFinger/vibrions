@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Marquez",
+    "age": 50,
+    "address": {
+        "street": "Jennifer Tunnel",
+        "city": "West Adam",
+        "state": "Nebraska",
+        "zip": "08811"
+    },
+    "contact": {
+        "phone": "3093133935",
+        "servicePhone": "800253844"
+    },
+    "birthday": "1975-30-08",
+    "ip": "178.249.16.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital born make full know. Protect language technology letter. They station board building pass traditional you.\nCustomer right impact worker evening. Market fund some sort Republican.",
+        "bio": "Tree final or follow information care along. Good name field situation decision today fly debate.\nRelate should soldier then break guess increase. Effort test which region list."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
