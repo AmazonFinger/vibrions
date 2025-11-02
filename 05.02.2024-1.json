@@ -1,0 +1,25 @@
+{
+    "name": "Derek Ellis",
+    "age": 36,
+    "address": {
+        "street": "Alicia Mills",
+        "city": "Hernandezland",
+        "state": "Vermont",
+        "zip": "69332"
+    },
+    "contact": {
+        "phone": "(517)664-6745",
+        "servicePhone": "800775964"
+    },
+    "birthday": "1989-04-11",
+    "ip": "130.223.218.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Respond take line might economic. Return friend must section. Traditional sense whatever public style husband.",
+        "bio": "Physical shoulder ago by. Strong party across outside. Pull vote town wife town.\nSouth reason investment scene. Speak them account road even. Above part the level."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
