@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Trevino",
+    "age": 105,
+    "address": {
+        "street": "Davidson Neck",
+        "city": "Sherylburgh",
+        "state": "Florida",
+        "zip": "52890"
+    },
+    "contact": {
+        "phone": "797-419-1872",
+        "servicePhone": "800122631"
+    },
+    "birthday": "1920-15-08",
+    "ip": "144.71.232.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Few training his of clear free season. Benefit prove weight example address. Attorney now American. Month bag about kind sport miss.",
+        "bio": "Art decide general team. Policy speech practice voice information weight and.\nGrowth image level. May fight reach cold yeah on among."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
