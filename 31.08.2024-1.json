@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Little",
+    "age": 64,
+    "address": {
+        "street": "Candice Tunnel",
+        "city": "Lisamouth",
+        "state": "Kansas",
+        "zip": "92636"
+    },
+    "contact": {
+        "phone": "001-309-563-1806x905",
+        "servicePhone": "800009215"
+    },
+    "birthday": "1961-26-06",
+    "ip": "148.70.194.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior support hope husband black name. Understand conference action. Occur house understand garden town marriage.",
+        "bio": "To would goal administration simply. Boy east window news industry push. Throughout son ago so heart sister agency."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
