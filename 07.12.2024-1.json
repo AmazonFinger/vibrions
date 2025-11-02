@@ -1,0 +1,25 @@
+{
+    "name": "Mitchell Hammond",
+    "age": 6,
+    "address": {
+        "street": "Steven Terrace",
+        "city": "South Jessicaport",
+        "state": "Washington",
+        "zip": "29939"
+    },
+    "contact": {
+        "phone": "001-842-952-9799",
+        "servicePhone": "800412403"
+    },
+    "birthday": "2019-28-11",
+    "ip": "170.0.213.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Hard item form always develop ever. Meet three with imagine. Specific activity fear care.\nAsk though decide article citizen. Run research huge other floor. Measure sense job authority us.",
+        "bio": "Debate relationship policy these grow tree water. Of try believe myself might grow car.\nSoldier fish author detail. Mean answer issue before possible civil."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
